@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tasneem Tarek – Full Stack .NET Developer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to content</a>
+    <nav>
+      <a href="#" class="nav-logo">T<span>.</span>Tarek</a>
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-list"
+      >
+        ☰
+      </button>
+      <ul class="nav-links" id="nav-list">
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div style="display: flex; align-items: center; gap: 0.75rem">
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle theme"
+          title="Toggle theme"
+        >
+          🌙
+        </button>
+        <a
+          href="mailto:tasneemtarek120@gmail.com"
+          class="btn-primary"
+          style="padding: 0.6rem 1.25rem; font-size: 0.82rem"
+          >Hire me</a
+        >
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-glow2"></div>
+      <div class="hero-content">
+        <div class="hero-badge">Available for opportunities</div>
+        <h1>
+          <span class="name">Tasneem Tarek</span>
+          <span class="role">Full Stack<br />.NET Developer</span>
+        </h1>
+        <p class="hero-bio">
+          Motivated .NET developer skilled in building robust web applications
+          with C#, ASP.NET Core, and Angular. Passionate about clean code,
+          scalable architecture, and delivering high-quality software.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View my work</a>
+          <a href="#contact" class="btn-outline">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-label">What I work with</div>
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card fade-in">
+          <div
+            class="skill-card-icon"
+            style="background: rgba(139, 92, 246, 0.12)"
+          >
+            🖥️
+          </div>
+          <h3>Backend</h3>
+          <div class="tags">
+            <span class="tag">C#</span>
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">Web API</span>
+            <span class="tag">MVC</span>
+            <span class="tag">Entity Framework</span>
+            <span class="tag">LINQ</span>
+            <span class="tag">SignalR</span>
+            <span class="tag">ADO.NET</span>
+          </div>
+        </div>
+        <div class="skill-card fade-in">
+          <div
+            class="skill-card-icon"
+            style="background: rgba(6, 182, 212, 0.1)"
+          >
+            🎨
+          </div>
+          <h3>Frontend</h3>
+          <div class="tags">
+            <span class="tag cyan">Angular</span>
+            <span class="tag cyan">TypeScript</span>
+            <span class="tag cyan">JavaScript</span>
+            <span class="tag cyan">HTML5</span>
+            <span class="tag cyan">CSS3</span>
+            <span class="tag cyan">Bootstrap</span>
+          </div>
+        </div>
+        <div class="skill-card fade-in">
+          <div
+            class="skill-card-icon"
+            style="background: rgba(245, 158, 11, 0.1)"
+          >
+            🗄️
+          </div>
+          <h3>Database & Tools</h3>
+          <div class="tags">
+            <span class="tag amber">SQL Server</span>
+            <span class="tag amber">Git & GitHub</span>
+            <span class="tag amber">CQRS / MediatR</span>
+            <span class="tag amber">FluentValidation</span>
+            <span class="tag amber">Clean Architecture</span>
+          </div>
+        </div>
+        <div class="skill-card fade-in">
+          <div
+            class="skill-card-icon"
+            style="background: rgba(16, 185, 129, 0.1)"
+          >
+            📐
+          </div>
+          <h3>Concepts</h3>
+          <div class="tags">
+            <span class="tag green">OOP</span>
+            <span class="tag green">SOLID Principles</span>
+            <span class="tag green">Design Patterns</span>
+            <span class="tag green">REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-label">What I've built</div>
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card fade-in">
+          <div class="project-num">01</div>
+          <h3>Imagine – Custom Apparel E-Commerce</h3>
+          <p>
+            Full-stack e-commerce platform for customizing hoodies and T-shirts.
+            Built with Angular frontend and .NET Web API following Clean
+            Architecture. Applied CQRS with MediatR and FluentValidation for
+            robust business logic.
+          </p>
+          <div class="tags">
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag cyan">Angular</span>
+            <span class="tag amber">Clean Architecture</span>
+            <span class="tag green">CQRS / MediatR</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-num">02</div>
+          <h3>Fitness Management Platform</h3>
+          <p>
+            Comprehensive gym management system built with ASP.NET MVC and SQL
+            Server. Features role-based access control for Admins, Coaches, and
+            Clients with workout scheduling, subscription management, and
+            progress tracking.
+          </p>
+          <div class="tags">
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag amber">SQL Server</span>
+            <span class="tag green">Role-Based Auth</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-num">03</div>
+          <h3>Vitalicare – Cancer Patient App</h3>
+          <p>
+            Mobile application connecting doctors with cancer patients for
+            appointment booking, medication tracking, and secure communication.
+            Graduation project graded A+.
+          </p>
+          <div class="tags">
+            <span class="tag cyan">Flutter</span>
+            <span class="tag">Cubit State Mgmt</span>
+            <span class="tag amber">Google Maps API</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-label">My journey</div>
+      <h2 class="section-title">Experience & Education</h2>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-date">07/2025 – 11/2025</div>
+          <div class="timeline-content">
+            <h3>Full Stack Web Development Intern</h3>
+            <div class="timeline-org">
+              ITI – Information Technology Institute (MCIT)
+            </div>
+            <p>
+              6-month intensive Code Camp program specializing in .NET and
+              Angular. Menoufia Branch.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in">
+          <div class="timeline-date">05/2025 – 07/2025</div>
+          <div class="timeline-content">
+            <h3>Mobile App Development Trainee</h3>
+            <div class="timeline-org">Creativa Innovation Hubs – NTI</div>
+            <p>
+              2-month intensive mobile development training program. Menoufia
+              Branch.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in">
+          <div class="timeline-date">10/2023 – 12/2023</div>
+          <div class="timeline-content">
+            <h3>Mobile App Developer</h3>
+            <div class="timeline-org">SSD Company (Remote)</div>
+            <ul>
+              <li>Developed cross-platform apps with Flutter</li>
+              <li>
+                Integrated Google Maps, Lottie animations, and Cubit state
+                management
+              </li>
+              <li>Followed clean code principles for scalability</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in">
+          <div class="timeline-date">09/2019 – 05/2023</div>
+          <div class="timeline-content">
+            <h3>B.Sc. Computer and Information Systems</h3>
+            <div class="timeline-org">Menofia University</div>
+            <p>
+              Grade:
+              <strong style="color: var(--accent2)"
+                >Excellent with Honors</strong
+              >
+              — Graduation Project: Vitalicare App (A+)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs">
+      <div class="section-label">Continuous learning</div>
+      <h2 class="section-title">Certifications</h2>
+      <div class="certs-grid">
+        <div class="cert-card fade-in">
+          <h4>CCNA – Cisco Certified Network Associate</h4>
+          <p>ENGOVATION · 02/2024 – 04/2024</p>
+        </div>
+        <div class="cert-card fade-in">
+          <h4>Graphic Design</h4>
+          <p>Creativa Hub Menoufia · 07/2023 – 08/2023</p>
+        </div>
+        <div class="cert-card fade-in">
+          <h4>Digital Marketing</h4>
+          <p>American Chamber of Commerce in Egypt · 10/2022 – 11/2022</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="display: flex; justify-content: center">
+      <div class="contact-box fade-in">
+        <h2>Let's work together 👋</h2>
+        <p>
+          I'm open to full-time roles, internships, and freelance projects. Feel
+          free to reach out!
+        </p>
+        <div class="contact-links">
+          <a href="mailto:tasneemtarek120@gmail.com" class="contact-link">
+            <svg
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            Email
+          </a>
+          <a
+            href="https://linkedin.com/in/tasneem-tarek1"
+            target="_blank"
+            class="contact-link"
+          >
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+              />
+              <rect width="4" height="12" x="2" y="9" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            LinkedIn
+          </a>
+          <a
+            href="https://github.com/TasneemTarik"
+            target="_blank"
+            class="contact-link"
+          >
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+              />
+            </svg>
+            GitHub
+          </a>
+          <a href="tel:01061450190" class="contact-link">
+            <svg
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+            Call
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Tasneem Tarek · Full Stack .NET Developer · Cairo, Maadi</span>
+      <!-- <span style="color:var(--accent)">Ready to relocate ✦</span> -->
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
